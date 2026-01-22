@@ -1,0 +1,10 @@
+[project]
+name = "wb-parser"
+version = "0.1.0"
+description = "Parsing products by query"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openpyxl>=3.1.5",
+    "playwright>=1.57.0",
+]
